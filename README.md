@@ -5,10 +5,10 @@
 *The template's six channels, sweeping from the plane with the largest brain area to the back, then to the front: T2-weighted; b0, the diffusion image without diffusion weighting; the tensor, colored by its principal direction (red left-right, green front-back, blue up-down); the soma and neurite fractions, from 0 to 1; and blockface.
 The y value under the grid is the plane's coordinate in NMT v2, in mm.*
 
-![MM1, MM2 and MM3's charted tracer labels (left) and MF8's (right) in the template, turning together](docs/media/tracers_rotation.gif)
+![MM1, MM2 and MM3's tracer labels (left) and MF8's (right) in the template, as regular sections, turning together](docs/media/tracers_rotation.gif)
 
-*Charted tracer-labeled fiber bundles and injection sites from four cases, carried into the template: MR243 (MM1), MR252 (MM2) and MR256 (MM3) on the left, and MF191 (MF8) on the right, mirrored from the left hemisphere.
-Each case is named with its injection site; MM3's site is not in these labels, so it is not drawn.
+*Tracer-labeled fiber bundles from four cases in the template, drawn as in the paper's Fig. 9a: each case's label, interpolated between its charted sections, cut into regular sections 0.5 mm thick every 1 mm along its own sectioning direction; MR243 (MM1), MR252 (MM2) and MR256 (MM3) on the left, and MF191 (MF8) on the right, mirrored from the left hemisphere.
+Each case is named with its injection site, outlined in white.
 The gray planes are two T2-weighted sections of the template, at the midline and in one coronal plane.*
 
 This is the code for the paper "A multimodal macaque template for aligning ex vivo MRI and microscopy" (Gonzales et al., in preparation).

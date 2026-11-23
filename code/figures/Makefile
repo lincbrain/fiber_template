@@ -183,11 +183,12 @@ s_tracer_fidelity:
 
 # Fig. 10, the tracer figure: each charted section's labels in 3D (a) and the internal capsule slabs (b), with its rotation video;
 # renders headless in settings/env/viz3d.yml (record fig_tracer_sections3d_v6_h9_c, the cases of settings/figures.yaml tracer_sections3d): skipped with a message when PY_VIZ3D is unset
-# the README's animation, docs/media/tracers_rotation.gif: the two views of Fig. 9a's four cases (MM1, MM2, MM3 and MF8), as charted, turning together, +-45 degrees
-# about the vertical axis (72 frames, 12 fps, 960 px, as the template's); settings/env/viz3d.yml, about 1.5 min and 1.6 GB of RAM
+# the charted sections' labels of Fig. 9's four cases (MM1, MM2, MM3 and MF8), as points, in two views turning together, +-45 degrees
+# about the vertical axis (72 frames, 12 fps, 960 px, as the template's); settings/env/viz3d.yml, about 1.5 min and 1.6 GB of RAM.
+# The README's docs/media/tracers_rotation.gif is not made here: the paper's analysis draws it from Fig. 9a's regular sections, as Fig. 9
 tracers-animation:
 	@if [ -z "$(PY_VIZ3D)" ]; then echo "SKIPPED tracers-animation: set PY_VIZ3D (settings/env/viz3d.yml; install.sh --with-figures-3d)"; \
-	else $(PY_VIZ3D) tracer_sections3d.py --animation ../../docs/media/tracers_rotation.gif; fi
+	else mkdir -p $(OUT)/figures && $(PY_VIZ3D) tracer_sections3d.py --animation $(OUT)/figures/tracers_rotation_charted.gif; fi
 
 tracer_sections3d:
 	@if [ -z "$(PY_VIZ3D)" ]; then echo "SKIPPED tracer_sections3d: set PY_VIZ3D (settings/env/viz3d.yml; install.sh --with-figures-3d)"; \

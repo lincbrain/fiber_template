@@ -12,7 +12,8 @@ Each record and figure runs in the same environment it ran in for the paper.
 | `make -C code/figures numbers-figures`    | the figures that also write a record |
 | `make -C code/figures figures`            | every figure |
 | `make -C code/figures check`              | compares the records with the paper's |
-| `make -C code/figures template-animation`, `tracers-animation` | the README's animations ([docs/media](../../docs/media/README.md)) |
+| `make -C code/figures template-animation` | the README's template animation ([docs/media](../../docs/media/README.md)) |
+| `make -C code/figures tracers-animation` | the charted sections' tracer labels as points, turning, into `outputs/figures/tracers_rotation_charted.gif`; the README's tracer animation is drawn by the paper's analysis, as Fig. 9 is ([docs/media](../../docs/media/README.md)) |
 
 `check` passes only after all three numbers targets have run.
 A target whose input is missing skips with a message; the inputs it may miss are your own copies of NMT v2 and CIVM-R (`settings/targets.yaml`) and raw data outside the data folder.
