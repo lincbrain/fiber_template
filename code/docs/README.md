@@ -16,14 +16,17 @@ The histology figures read the JPEG 2000 sections and need `$PY_TIRL`; the other
 
 ## The documentation site
 
-`mkdocs.yml`, at the top of the repository, builds the pages of `docs/` into a site as they are: a home page, the overview, the tutorials, the how-to pages, the brain identifiers, the FAQ and troubleshooting, with a search box.
+[Zensical](https://zensical.org) reads `mkdocs.yml`, at the top of the repository, and builds the pages of `docs/` into a site as they are: a home page, the overview, the tutorials, the how-to pages, the brain identifiers, the FAQ and troubleshooting, with a search box.
 
 ```text
-pip install mkdocs-material      in any Python environment; the pipeline's environments do not need it
-mkdocs build --strict            writes site/; stops at a broken link or a link to a heading that does not exist
-mkdocs serve                     shows the site on this machine while you edit
+pip install zensical==0.1.5                       in any Python environment; the pipeline's environments do not need it
+PYTHONPATH=code/docs zensical build --strict      writes site/
+PYTHONPATH=code/docs zensical serve               shows the site on this machine while you edit
 ```
+
+Each push to `main` builds the site and publishes it on GitHub Pages (`.github/workflows/docs.yml`).
 
 The pages keep their relative links, so they read the same on GitHub.
 `site_links.py` sends the links that leave `docs/`, to the code, the settings or the tests, to the same file on GitHub.
+Zensical checks links before `site_links.py` rewrites them, so its link check is off in `mkdocs.yml`; `tests/test_docs_site.py` checks that every relative link leads to a file.
 A new page goes into the `nav` list of `mkdocs.yml`; `tests/test_docs_site.py` says so if it is missing.

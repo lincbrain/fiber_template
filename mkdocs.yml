@@ -12,11 +12,12 @@ theme:
     - navigation.sections
     - navigation.top
     - content.code.copy
-hooks:
-  - code/docs/site_links.py       # a link that leaves docs/ goes to that file on GitHub
+markdown_extensions:
+  - site_links                    # a link that leaves docs/ goes to that file on GitHub
 validation:
   links:
-    anchors: warn                 # with --strict, a link to a heading that does not exist stops the build
+    not_found: ignore
+    anchors: ignore
 nav:
   - Home: README.md
   - Overview: overview.md
