@@ -2,7 +2,7 @@
 tests, goes to that file in the repository on GitHub.
 
 You need
-    nothing: MkDocs loads this file itself (mkdocs.yml, `hooks`).
+    nothing: site_links_extension.py applies it to every page.
 What it does
     The Markdown files keep their relative links, which GitHub follows as they are. A site built from docs/ holds only docs/, so
     on each page a link whose target is outside docs/ is rewritten to https://github.com/lincbrain/fiber_template/blob/main/<path>.
@@ -26,9 +26,9 @@ def outside(page_path, url):
     return None if target == "docs" or target.startswith("docs/") else target + sep + anchor
 
 
-def on_page_markdown(markdown, page, **kwargs):
+def rewrite(markdown, page_path):
     def fix(m):
-        target = outside(page.file.src_uri, m.group(2))
+        target = outside(page_path, m.group(2))
         return m.group(0) if target is None else f"[{m.group(1)}]({REPO}{target})"
 
     return LINK.sub(fix, markdown)
