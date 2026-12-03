@@ -19,7 +19,7 @@ The histology figures read the JPEG 2000 sections and need `$PY_TIRL`; the other
 [Zensical](https://zensical.org) reads `mkdocs.yml`, at the top of the repository, and builds the pages of `docs/` into a site as they are: a home page, the overview, the tutorials, the how-to pages, the brain identifiers, the FAQ and troubleshooting, with a search box.
 
 ```text
-pip install zensical==0.1.5                       in any Python environment; the pipeline's environments do not need it
+pip install zensical==0.1.5                       in any Python 3.11 or newer environment; the pipeline's environments do not need it
 PYTHONPATH=code/docs zensical build --strict      writes site/
 PYTHONPATH=code/docs zensical serve               shows the site on this machine while you edit
 ```
