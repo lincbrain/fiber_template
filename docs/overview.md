@@ -6,7 +6,7 @@ The commands are in the [tutorials](tutorials/00_start_here.md), and the terms a
 ## The package
 
 The package has three parts.
-The template is published as LINC dataset 000059, and the code is this repository.
+The template is published in DANDI dataset [001372](https://dandiarchive.org/dandiset/001372/draft), under `derivatives/template/`, and the code is this repository.
 The data folder, `fiber_template_data`, holds the inputs, the results and another copy of the template (in `template/outputs/`), and stays with the laboratory.
 
 ![The chain from a histology section to the template, with the two routes of a blockface volume](tutorials/figures/overview_01_chain.png)

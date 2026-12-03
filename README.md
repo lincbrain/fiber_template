@@ -61,7 +61,7 @@ If you use this code or the template, please cite the paper ([CITATION.cff](CITA
 > Haber SN, Balbastre Y, Yendiki A. A multimodal macaque template for aligning
 > ex vivo MRI and microscopy. In preparation.
 
-The code is under the Apache License 2.0 ([LICENSE](LICENSE), [NOTICE](NOTICE)), and the template (LINC dataset 000059) is under CC BY 4.0.
+The code is under the Apache License 2.0 ([LICENSE](LICENSE), [NOTICE](NOTICE)), and the template (in DANDI dataset 001372) is under CC BY 4.0.
 
 ## Contact
 
