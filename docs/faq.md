@@ -8,7 +8,7 @@ Terms are explained in the [overview](overview.md) and its [glossary](overview.m
 ### I only want the template. Do I need the code?
 
 No.
-The template is in LINC dataset 000059, under `derivatives/template/`: its MRI channels in `anat/` and `dwi/`, its masks and labels in `labels/`, the transforms to and from NMT v2, INIA19 and CIVM-R in `xfms/`, and its blockface channel in `micr/`, in color at 0.15 mm in the template's frame, with its photographed fraction and synthesized mask.
+The template is in DANDI dataset [001372](https://dandiarchive.org/dandiset/001372/draft), under `derivatives/template/`: its MRI channels in `anat/` and `dwi/`, its masks and labels in `labels/`, the transforms to and from NMT v2, INIA19 and CIVM-R in `xfms/`, and its blockface channel in `micr/`, in color at 0.15 mm in the template's frame, with its photographed fraction and synthesized mask.
 The data folder's `template/outputs/` holds every file: the blockface channel at both 0.25 mm and 0.15 mm, all five files of each, and the blockface template in its own space.
 Any NIfTI viewer, such as FSLeyes or ITK-SNAP, opens it.
 To apply its mappings to NMT v2, INIA19 and CIVM-R without this code, see the dataset's `README.txt`, which gives one command for each direction.
@@ -117,7 +117,7 @@ Yes, if you have your own copy of that template: use `shared.xfm apply` with `at
 
 ### What may I share, and where?
 
-The template is in LINC dataset 000059 and the histology sections are in 000003.
+The template is in DANDI dataset [001372](https://dandiarchive.org/dandiset/001372/draft), under `derivatives/template/`, and the histology sections are in LINC dataset 000003.
 A brain's MRI results do not go into 000059; if they are shared at all, they go into that brain's own LINC dataset.
 The photographs, the blockface volumes and everything computed from them stay with the laboratory; the per-brain data the paper reports (each sectioned brain's blockface volume, photographed-fraction map, mask of synthesized voxels and registrations, and the tracer labels of the four cases) are available on request ([contact](../README.md#contact)).
 
