@@ -35,7 +35,7 @@ def menu(nav):
     return out
 
 
-def hook():
+def site_links():
     spec = importlib.util.spec_from_file_location("site_links", REPO / "code" / "docs" / "site_links.py")
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
@@ -45,6 +45,7 @@ def hook():
 def test_the_menu_names_every_page():
     cfg = site()
     assert cfg["docs_dir"] == "docs" and "site_links_extension" in cfg["markdown_extensions"]
+    assert (REPO / "code" / "docs" / "site_links_extension.py").is_file()
     pages = menu(cfg["nav"])
     assert pages and all((DOCS / p).is_file() for p in pages), [p for p in pages if not (DOCS / p).is_file()]
     notes = {p.relative_to(DOCS).as_posix() for p in DOCS.rglob("README.md")} - {"README.md"}     # a subfolder's own note
@@ -53,7 +54,7 @@ def test_the_menu_names_every_page():
 
 
 def test_every_relative_link_leads_to_a_file():
-    outside, broken, sent = hook().outside, [], 0
+    outside, broken, sent = site_links().outside, [], 0
     for page in sorted(DOCS.rglob("*.md")):
         rel = page.relative_to(DOCS).as_posix()
         text = re.sub(r"```.*?```", "", page.read_text(encoding="utf-8"), flags=re.S)
