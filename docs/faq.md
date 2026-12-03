@@ -118,7 +118,6 @@ Yes, if you have your own copy of that template: use `shared.xfm apply` with `at
 ### What may I share, and where?
 
 The template is in DANDI dataset [001372](https://dandiarchive.org/dandiset/001372/draft), under `derivatives/template/`, and the histology sections are in LINC dataset 000003.
-A brain's MRI results, which this code computes from its scans, do not go into 001372, even for the four brains whose scans it holds ([brain identifiers](brain_identifiers.md)); if they are shared at all, they go into that brain's own LINC dataset.
 The photographs, the blockface volumes and everything computed from them stay with the laboratory; the per-brain data the paper reports (each sectioned brain's blockface volume, photographed-fraction map, mask of synthesized voxels and registrations, and the tracer labels of the four cases) are available on request ([contact](../README.md#contact)).
 
 ### How do I report a problem?
