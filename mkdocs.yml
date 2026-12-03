@@ -1,6 +1,7 @@
 # The documentation site, built from docs/ as it is. How to build it: code/docs/README.md
 site_name: fiber_template
 site_description: Code and documentation for a multimodal macaque template that aligns ex vivo MRI and microscopy
+site_url: https://lincbrain.github.io/fiber_template/
 repo_url: https://github.com/lincbrain/fiber_template
 repo_name: lincbrain/fiber_template
 edit_uri: ""
