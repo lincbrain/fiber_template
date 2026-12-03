@@ -13,7 +13,7 @@ theme:
     - navigation.top
     - content.code.copy
 markdown_extensions:
-  - site_links                    # a link that leaves docs/ goes to that file on GitHub
+  - site_links_extension          # a link that leaves docs/ goes to that file on GitHub
 validation:
   links:
     not_found: ignore

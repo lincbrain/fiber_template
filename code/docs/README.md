@@ -27,6 +27,6 @@ PYTHONPATH=code/docs zensical serve               shows the site on this machine
 Each push to `main` builds the site and publishes it on GitHub Pages (`.github/workflows/docs.yml`).
 
 The pages keep their relative links, so they read the same on GitHub.
-`site_links.py` sends the links that leave `docs/`, to the code, the settings or the tests, to the same file on GitHub.
+`site_links.py` sends the links that leave `docs/`, to the code, the settings or the tests, to the same file on GitHub; `site_links_extension.py` applies it to each page as Zensical builds it.
 Zensical checks links before `site_links.py` rewrites them, so its link check is off in `mkdocs.yml`; `tests/test_docs_site.py` checks that every relative link leads to a file.
 A new page goes into the `nav` list of `mkdocs.yml`; `tests/test_docs_site.py` says so if it is missing.

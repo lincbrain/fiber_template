@@ -2,7 +2,7 @@
 tests, goes to that file in the repository on GitHub.
 
 You need
-    nothing: Zensical loads this file itself (mkdocs.yml, `markdown_extensions`), with code/docs on PYTHONPATH.
+    nothing: site_links_extension.py applies it to every page.
 What it does
     The Markdown files keep their relative links, which GitHub follows as they are. A site built from docs/ holds only docs/, so
     on each page a link whose target is outside docs/ is rewritten to https://github.com/lincbrain/fiber_template/blob/main/<path>.
@@ -32,20 +32,3 @@ def rewrite(markdown, page_path):
         return m.group(0) if target is None else f"[{m.group(1)}]({REPO}{target})"
 
     return LINK.sub(fix, markdown)
-
-
-def makeExtension(**kwargs):
-    from markdown import Extension
-    from markdown.preprocessors import Preprocessor
-    from zensical.extensions.context import ContextPreprocessor
-
-    class SiteLinks(Preprocessor):
-        def run(self, lines):
-            page = ContextPreprocessor.from_markdown(self.md).page
-            return rewrite("\n".join(lines), page.path).split("\n")
-
-    class SiteLinksExtension(Extension):
-        def extendMarkdown(self, md):
-            md.preprocessors.register(SiteLinks(md), "site_links", 40)
-
-    return SiteLinksExtension(**kwargs)

@@ -44,7 +44,7 @@ def hook():
 
 def test_the_menu_names_every_page():
     cfg = site()
-    assert cfg["docs_dir"] == "docs" and "site_links" in cfg["markdown_extensions"]
+    assert cfg["docs_dir"] == "docs" and "site_links_extension" in cfg["markdown_extensions"]
     pages = menu(cfg["nav"])
     assert pages and all((DOCS / p).is_file() for p in pages), [p for p in pages if not (DOCS / p).is_file()]
     notes = {p.relative_to(DOCS).as_posix() for p in DOCS.rglob("README.md")} - {"README.md"}     # a subfolder's own note
