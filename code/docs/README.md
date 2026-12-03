@@ -24,7 +24,7 @@ PYTHONPATH=code/docs zensical build --strict      writes site/
 PYTHONPATH=code/docs zensical serve               shows the site on this machine while you edit
 ```
 
-Each push to `main` builds the site and publishes it on GitHub Pages (`.github/workflows/docs.yml`).
+Each push to `main` builds the site and publishes it on GitHub Pages; each pull request builds it without publishing (`.github/workflows/docs.yml`).
 
 The pages keep their relative links, so they read the same on GitHub.
 `site_links.py` sends the links that leave `docs/`, to the code, the settings or the tests, to the same file on GitHub; `site_links_extension.py` applies it to each page as Zensical builds it.
