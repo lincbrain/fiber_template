@@ -50,7 +50,7 @@ The [tutorials](docs/tutorials/00_start_here.md) walk through the method on the 
 
 ## The data
 
-The template is in LINC dataset 000059, under `derivatives/template/`, and the histology sections are in 000003.
+The template is in DANDI dataset [001372](https://dandiarchive.org/dandiset/001372/draft), under `derivatives/template/`, and the histology sections are in LINC dataset 000003.
 Every brain's inputs and results, the template and the trained networks are in the data folder, which stays with the laboratory ([overview](docs/overview.md#the-data-folder)); the per-brain data the paper reports are available on request ([contact](#contact)).
 
 ## Cite and license
@@ -61,7 +61,7 @@ If you use this code or the template, please cite the paper ([CITATION.cff](CITA
 > Haber SN, Balbastre Y, Yendiki A. A multimodal macaque template for aligning
 > ex vivo MRI and microscopy. In preparation.
 
-The code is under the Apache License 2.0 ([LICENSE](LICENSE), [NOTICE](NOTICE)), and the template (LINC dataset 000059) is under CC BY 4.0.
+The code is under the Apache License 2.0 ([LICENSE](LICENSE), [NOTICE](NOTICE)), and the template (in DANDI dataset 001372) is under CC BY 4.0.
 
 ## Contact
 
